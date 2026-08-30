@@ -14,7 +14,7 @@ function Navbar({ totalItems }) {
         href="#home"
         onClick={(event) => scrollTo(event, "#home")}
       >
-        Style Store
+        MY STORE
       </a>
 
       <div className="navbar__links">

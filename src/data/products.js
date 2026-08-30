@@ -9,6 +9,14 @@ import salwarSuit from "../assets/farshi salwar suit ✨❤️ cotton for summer
 import cropSweater from "../assets/Verdusa Women's Hollow Out Drop Shoulder Crop Sweater Boat Neck Long Sleeve Cover Up.jpg";
 import burgundySweater from "../assets/BUY IT HERE 👇🏼Burgundy Off Shoulder Sweater_ fall outfit.jpg";
 
+import skirtSuit from "../assets/Skirt Suits.jpg";
+import anarkali from "../assets/under ₹799😍Hot Pink Anarkali Suit Set 💖 _ Wedding & Festive Look “Shop now from link 🔗.jpg";
+import middy from "../assets/35 Stylish Wedding Guest Outfits for Every___.jpg";
+import purpleAnarkali from "../assets/💜 Elegant Mauve Anarkali Suit Inspiration ✨.jpg";
+import topJeans from "../assets/❤️.jpg";
+import midi from "../assets/1042372276272006296.jpg";
+import offShoulder from "../assets/burgundy-mermaid-dress.jpg";
+
 export const products = [
   {
     id: 1,
@@ -22,7 +30,7 @@ export const products = [
     name: "Stylish Black Dress",
     price: 1899,
     image: stylishBlackDress,
-    category: "Women Fashion",
+    category: "Dresses",
   },
   {
     id: 3,
@@ -47,9 +55,9 @@ export const products = [
   },
   {
     id: 6,
-    name: "Sweetheart Neck Mini Dress",
-    price: 1499,
-    image: sweetheartDress,
+    name: "Elegant Burgundy Mermaid Dress",
+    price: 2199,
+    image: offShoulder,
     category: "Dresses",
   },
   {
@@ -80,46 +88,46 @@ export const products = [
     image: burgundySweater,
     category: "Winter Wear",
   },
-    {
+  {
     id: 11,
-    name: "Black Stylish Dress",
-    price: 1799,
-    image: blackDress,
+    name: "Stylish Midi Dress",
+    price: 1599,
+    image: midi,
     category: "Dresses",
   },
   {
     id: 12,
-    name: "Elegant Cocoa Charm Ensemble",
-    price: 1699,
-    image: cocoaEnsemble,
-    category: "Women Fashion",
+    name: "Elegant Mauve Anarkali Suit",
+    price: 1799,
+    image: purpleAnarkali,
+    category: "Ethnic Wear",
   },
   {
     id: 13,
-    name: "Festive Suit",
-    price: 1999,
-    image: festiveSuit,
-    category: "Ethnic Wear",
-  },
-  {
-    id: 14,
-    name: "Sweetheart Neck Mini Dress",
-    price: 1499,
-    image: sweetheartDress,
+    name: "Wedding Guest Dress",
+    price: 1699,
+    image: middy,
     category: "Dresses",
   },
   {
+    id: 14,
+    name: "Hot Pink Anarkali Suit",
+    price: 799,
+    image: anarkali,
+    category: "Ethnic Wear",
+  },
+  {
     id: 15,
-    name: "Linen Blouse",
-    price: 999,
-    image: linenBlouse,
-    category: "Tops",
+    name: "Skirt Suit",
+    price: 1899,
+    image: skirtSuit,
+    category: "Women Fashion",
   },
   {
     id: 16,
-    name: "Cotton Salwar Suit",
-    price: 1799,
-    image: salwarSuit,
-    category: "Ethnic Wear",
+    name: "Casual Top and Jeans Outfit",
+    price: 1299,
+    image: topJeans,
+    category: "Casual Wear",
   },
 ];
