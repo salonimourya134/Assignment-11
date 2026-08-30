@@ -1,0 +1,14 @@
+.page {
+  margin: 0;
+  min-width: 100%;
+  background: #faf8f7;
+  color: #292322;
+  font-family: Arial, sans-serif;
+}
+
+.page *,
+.page *::before,
+.page *::after {
+  box-sizing: border-box;
+}
+
