@@ -36,7 +36,7 @@
 
 .navbar__link {
   color: black;
-  font-size: 1.12rem;
+  font-size: 1rem;
 }
 
 .navbar__cart {
@@ -50,6 +50,7 @@
 
 .navbar__icon {
   font-size: 1.25rem;
+  color:black;
 }
 
 .navbar__count {
